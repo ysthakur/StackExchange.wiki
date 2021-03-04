@@ -25,13 +25,15 @@ There are two structures used for control flow:
 
 Here are some of Stack Exchange's commands:
 
-| Command | Stack (before)  | Stack (after)   | Description
-|---------|-----------------|-----------------|------------
-| s       | {a, b, ...s}    | {b, a, ...s}    | Swap the top two stacks
-| S       | {a, b, c, ..s}  | {c, b, a, ..s}  | Swap the top stack with the third stack
-| b       | {a, ...s, z}    | {z, ...s, a}    | Swap the top and bottom elements
-| d       | {a, ...s}       | {...s, a}       | Send the top element to the bottom
-| u       | {...s, z}       | {z, ...s}       | Bring the bottom element to the top
-| d       | {a, ...s}       | {a, a, ...s}    | Duplicate the top stack
-| e       | s               | {{}, ...s}      | Push an empty stack
-| (space) | s               | s               | No-op
+| Command | Stack (before)         | Stack (after)        | Description
+|---------|------------------------|----------------------|------------
+| d       | {a, ...s}              | {...s, a}            | Send the top element to the bottom
+| u       | {...s, z}              | {z, ...s}            | Bring the bottom element to the top
+| D       | {a, ...s}              | {a, a, ...s}         | Duplicate the top stack
+| p       | {a, ...s}              | s                    | Discard the top stack
+| P       | {{a, ..., z}, ...s}    | {z, ..., a, ...s}    | dump top stack's elements onto stack in reverse
+| e       | s                      | {{}, ...s}           | Push an empty stack
+| r       | {a, ..., z}            | {z, ..., a}          | Reverse the stack
+| E       | s                      | {s}                  | Enclose entire stack in a stack
+| h       | {a, ...s}              | a                    | Discard all but the top stack
+| (space) | s                      | s                    | No-op
